@@ -36,7 +36,7 @@ dependencies = []
 # poetry install --extras dev
 # pip install .[dev]
 dev = [
-  "coverage==7.17.0",
+  "coverage==7.18.0",
   "deptry==0.25.1",
   "docstring-parser==0.18.0",
   "pytest==9.1.1",
